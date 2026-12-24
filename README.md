@@ -32,6 +32,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 
 &nbsp;
 
+<!-- PATCHES_END -->
 
 ## 📜 License
 
