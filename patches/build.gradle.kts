@@ -14,7 +14,7 @@ group = "app.patchcore"
 
 patches {
     about {
-        name = "PatchCore Patches"
+        name = "PatchCore"
         description = "Custom Morphe patches for apps I use"
         source = "git@github.com:ItsArhamRiaz/PatchCore-Patches.git"
         author = "ItsArhamRiaz"
