@@ -1,12 +1,10 @@
-# 👋🧩 Morphe Patches template
+# 👋🧩 PatchCore Patches
 
-Template repository for Morphe Patches.
+Custom Morphe patches for apps I use.
 
 ## ❓ About
 
-Morphe Patches for apps I use.
-
-<!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
+Custom Morphe patches for apps I use. This repo collects the patches I made for the apps I use.
 
 ### How to use these patches
 
@@ -19,13 +17,13 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v0.1.2](https://github.com/ItsArhamRiaz/PatchCore-Patches/releases/tag/v0.1.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v0.1.0](https://github.com/ItsArhamRiaz/PatchCore-Patches/releases/tag/v0.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**XYZ app**](PATCHES.md#xyz-app-comexampleapp) | 1 | `2.0.0`, `1.0.2` | [`com.example.app`](https://play.google.com/store/apps/details?id=com.example.app) |
+| 1 | [**Nusuk**](PATCHES.md#nusuk-commohnusukapp) | 1 | `17.8.1` | [`com.moh.nusukapp`](https://play.google.com/store/apps/details?id=com.moh.nusukapp) |
 <!-- PATCHES_END -->
 
 ## 📜 License
 
-ItsArhamRiaz Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+PatchCore Patches are licensed under the [GNU General Public License v3.0](LICENSE)
