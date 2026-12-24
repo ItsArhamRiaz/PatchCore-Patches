@@ -10,15 +10,14 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.patchcore"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
+        name = "PatchCore Patches"
+        description = "Custom Morphe patches for apps I use"
+        source = "git@github.com:ItsArhamRiaz/PatchCore-Patches.git"
+        author = "ItsArhamRiaz"
         contact = "na"
         website = "na"
         license = "GPLv3"
