@@ -17,11 +17,21 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v0.1.0](https://github.com/ItsArhamRiaz/PatchCore-Patches/releases/tag/v0.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0](https://github.com/ItsArhamRiaz/PatchCore-Patches/releases/tag/v1.1.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**5 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Nusuk**](PATCHES.md#nusuk-commohnusukapp) | 1 | `17.8.1` | [`com.moh.nusukapp`](https://play.google.com/store/apps/details?id=com.moh.nusukapp) |
+| 1 | [**Nusuk**](PATCHES.md#nusuk-commohnusukapp) | 5 | `17.8.1` (experimental `any`) | [`com.moh.nusukapp`](https://play.google.com/store/apps/details?id=com.moh.nusukapp) |
+
+### Nusuk (`com.moh.nusukapp`)
+
+| Patch | Description |
+|---|---|
+| **Disable root detection** | Forces Nusuk's root/device check to report an unrooted device and neutralizes the AppProtectionGuard block actions. |
+| **Disable exact alarm prompt** | Prevents Nusuk from redirecting to Android exact alarm or app info settings on every launch. |
+| **Disable notification permission prompt** | Prevents Nusuk from repeatedly prompting to enable notifications on launch. |
+| **Disable calendar permission sheet** | Hides the in-app calendar permission bottom sheet prompt. |
+| **Disable permission required sheet** | Hides the "Permission Required" bottom sheet prompting to open Settings. |
 <!-- PATCHES_END -->
 
 ## 📜 License

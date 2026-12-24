@@ -14,10 +14,10 @@ group = "app.nusuk"
 
 patches {
     about {
-        name = "Nusuk Patches"
+        name = "PatchCore Patches"
         description = "Disables root detection and suppresses repeated permission prompts in Nusuk"
-        source = "https://github.com/local/nusuk-morphe-patches"
-        author = "Custom"
+        source = "https://github.com/ItsArhamRiaz/PatchCore-Patches"
+        author = "ItsArhamRiaz"
         contact = "na"
         website = "na"
         license = "GPLv3"
