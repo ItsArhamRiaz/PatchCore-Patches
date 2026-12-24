@@ -35,4 +35,4 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+ItsArhamRiaz Patches are licensed under the [GNU General Public License v3.0](LICENSE)
