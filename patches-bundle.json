@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-24T11:20:03Z",
-  "description": "New Features\r\n\r\nRun Nusuk on Rooted Phones\r\n\r\n**Full Changelog**: https://github.com/ItsArhamRiaz/PatchCore-Patches/commits/v0.1.0",
-  "download_url": "https://github.com/ItsArhamRiaz/PatchCore-Patches/releases/download/v0.1.0/patches-0.1.0.mpp",
+  "created_at": "2026-12-24T12:14:52",
+  "description": "## [0.1.1](https://github.com/ItsArhamRiaz/PatchCore-Patches/compare/v0.1.0...v0.1.1) (2026-12-24)\n\n### 🐛 Bug Fixes\n\n* populate patches-bundle.json for v0.1.0 release ([bbef389](https://github.com/ItsArhamRiaz/PatchCore-Patches/commit/bbef389af1a42a2842034c61aea5466db2b3d7fc))",
+  "download_url": "https://github.com/ItsArhamRiaz/PatchCore-Patches/releases/download/v0.1.1/patches-0.1.1.mpp",
   "signature_download_url": "",
-  "version": "0.1.0"
+  "version": "0.1.1"
 }
