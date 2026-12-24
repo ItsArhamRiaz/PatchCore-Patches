@@ -10,14 +10,14 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.patchcore"
+group = "app.nusuk"
 
 patches {
     about {
-        name = "PatchCore"
-        description = "Custom Morphe patches for apps I use"
-        source = "git@github.com:ItsArhamRiaz/PatchCore-Patches.git"
-        author = "ItsArhamRiaz"
+        name = "Nusuk Patches"
+        description = "Disables root detection and suppresses repeated permission prompts in Nusuk"
+        source = "https://github.com/local/nusuk-morphe-patches"
+        author = "Custom"
         contact = "na"
         website = "na"
         license = "GPLv3"
