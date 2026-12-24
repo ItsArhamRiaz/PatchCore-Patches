@@ -1,15 +1,15 @@
 # Patches
 
-> Generated from `patches-list.json` — **v0.1.2** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v0.1.0** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
 
 ---
 
-## XYZ app (com.example.app)
+## Nusuk (com.moh.nusukapp)
 
-**Supported versions:** `2.0.0` `1.0.2`
+**Supported versions:** `17.8.1`
 
 | Patch | Details |
 |---|---|
-| **Example Patch** | Example patch to start with. |
+| **Disable root detection** | Forces Nusuk's root/device check to report an unrooted device and neutralizes the AppProtectionGuard block actions. |
 
 ---
