@@ -21,7 +21,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | [**Nusuk**](PATCHES.md#nusuk-commohnusukapp) | 5 | `17.8.1` (experimental `any`) | [`com.moh.nusukapp`](https://play.google.com/store/apps/details?id=com.moh.nusukapp) |
+| 1 | [**Nusuk**](PATCHES.md#nusuk-commohnusukapp) | 5 | `17.8.1` | [`com.moh.nusukapp`](https://play.google.com/store/apps/details?id=com.moh.nusukapp) |
 
 ### Nusuk (`com.moh.nusukapp`)
 
