@@ -1,3 +1,9 @@
+## [1.2.0](https://github.com/ItsArhamRiaz/PatchCore-Patches/compare/v1.1.0...v1.2.0) (2026-12-29)
+
+### ✨ New Features
+
+* add analytics and MicroG patches for Nusuk ([0e3e854](https://github.com/ItsArhamRiaz/PatchCore-Patches/commit/0e3e8542973925f5833ba1728c7dde3d51fca53f))
+
 ## [1.1.0](https://github.com/ItsArhamRiaz/PatchCore-Patches/compare/v0.1.0...v1.1.0) (2026-12-24)
 
 ### ✨ Features
