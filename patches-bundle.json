@@ -1,6 +1,6 @@
 {
   "created_at": "2026-12-29T07:03:39",
-  "description": "## [1.2.0](https://github.com/ItsArhamRiaz/PatchCore-Patches/compare/v1.1.0...v1.2.0) (2026-12-29)\n\n### ✨ New Features\n\n* add analytics and MicroG patches for Nusuk ([0e3e854](https://github.com/ItsArhamRiaz/PatchCore-Patches/commit/0e3e8542973925f5833ba1728c7dde3d51fca53f))",
+  "description": "Combined Nusuk patches:\n- Disable analytics\n- Google login via MicroG\n- Disable root detection\n- Disable exact alarm prompt\n- Disable notification permission prompt\n- Disable calendar permission sheet\n- Disable permission required sheet",
   "download_url": "https://github.com/ItsArhamRiaz/PatchCore-Patches/releases/download/v1.2.0/patches-1.2.0.mpp",
   "signature_download_url": "",
   "version": "1.2.0"
